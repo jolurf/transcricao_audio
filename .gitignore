@@ -1,0 +1,17 @@
+.env
+data/
+venv/
+__pycache__/
+*.pyc
+
+# editor
+.vscode/
+
+# scratch (fragmento antigo da config do Colab, substituído por config.py)
+sample.py
+
+# saídas locais da transcrição
+transcricao_consulta.txt
+transcricao_consulta.json
+similaridade.png
+*.wav

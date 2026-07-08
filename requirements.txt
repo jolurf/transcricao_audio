@@ -1,0 +1,24 @@
+# Versões EFETIVAMENTE instaladas e validadas neste ambiente (Python 3.13, CPU).
+#
+# NOTA sobre numpy: a HANDOFF §3.7 recomenda pinar numpy 1.26.4. Aquela lição vale
+# para versões ANTIGAS de whisperx/pyannote. Este ambiente roda whisperx 3.8.6 +
+# pyannote.audio 4.0.5, que já suportam numpy 2.x — por isso usamos numpy 2.5.0.
+# Não faça downgrade para numpy 1.x aqui: ele nem compila em Python 3.13.
+#
+# PyTorch: instalar a roda CPU-only (sem CUDA) — ver create_env.sh:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+torch==2.8.0
+whisperx==3.8.6
+pyannote.audio==4.0.5
+ctranslate2==4.8.0
+faster-whisper==1.2.1
+
+sounddevice==0.5.5
+soundfile==0.14.0
+python-dotenv==1.2.2
+matplotlib==3.11.0
+
+numpy==2.5.0
+scipy==1.18.0
+scikit-learn==1.9.0
